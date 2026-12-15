@@ -854,6 +854,26 @@ Once you've done this, you can begin customising your device, such as by [instal
 
 ---
 
+### RepriseOS
+
+RepriseOS adds features to Apple's original iPod classic firmware. You keep the Apple menus and can still sync through Finder or iTunes. Available features include a five-band custom EQ, Dark Mode, Night Shift, and a playback queue with Play Next and Up Next.[^repriseos]
+
+It runs on iPod classic models **6G, 6.5G and 7G** with FAT32 or clean, case-insensitive HFS+ storage. On a 6G or 6.5G, using more than 128 GB after a [storage limit mod](#bypassing-6th-generation-storage-limits) is still experimental.[^repriseos_faq]
+
+<Alert type="warning">
+  RepriseOS is experimental. Back up your music and files before installing.
+</Alert>
+
+Get the [RepriseOS installer](https://repriseos.com/#download) for macOS, Windows or Linux. Select `iPod_38.2.0.5.ipsw` in the installer, then follow its on-screen instructions to install the firmware in [DFU mode](#dfu-mode).[^repriseos_faq]
+
+RepriseOS installs alongside Apple's firmware. You can choose a system when the iPod starts.[^repriseos_faq]
+
+- Start the iPod without pressing any buttons to use **RepriseOS**.
+- Hold **Menu** or turn on the **Hold** switch to use the **original Apple firmware**.
+- Hold **Play/Pause** to use **Rockbox**, if installed. To add Rockbox, install only its files to keep the RepriseOS bootloader.
+
+---
+
 ### Installing games
 
 Reddit user [Olsro](https://www.reddit.com/user/OlsroFR/)[^reddit_user_olsro_donate] (again!) has managed [to preserve ALL iPod Classic games](https://github.com/Olsro/ipodclickwheelgamespreservationproject). Follow the guide there to install all of the original iPod games on your device.
@@ -887,21 +907,18 @@ This is also where some of the old emulator ecosystem fits in. ZeroSlackr includ
 
 ### iPodWizard
 
+iPodWizard is a Windows editor for Apple's original iPod firmware. You can use it to change graphics, fonts, menu text, layouts and boot images. Among the models in this guide, it supports the **5th- and 5.5th-generation iPod Video**.[^wayback_ipodwizard_article][^github_ipodwizard_v135]
+
+Version 1.3.6 warns you if a bootloader edit fails its check and makes the selected block easier to see in the hex editor. It also lets you adjust the clicker's tone and duration on 3G, 4G and 5G iPods, which can change how a [Taptic mod](#taptic-mod) feels.[^reddit_ipodwizard_v136] [Windows download and release notes](https://github.com/TheMetalWizard/iPodWizard/releases/tag/v1.3.6)
+
+The maintainer announced a pause in development on 1 December 2026.[^github_ipodwizard_pause]
+
 <Alert type="warning">
-  iPodWizard is legacy Windows software for modifying stock iPod firmware. The archived
-  documentation lists the **iPod classic 6th generation as unsupported**, so this is mainly relevant to
-  older compatible models such as the 5th/5.5th generation.
+  Back up your iPod before writing changes. Use firmware for your exact model and keep a copy of the
+  original firmware for recovery.
 </Alert>
 
-iPodWizard was used for cosmetic firmware edits on the original Apple interface: graphics, fonts, strings, layouts, boot images, and similar UI resources[^wayback_ipodwizard_article]. There was a small iPodWizard forum revival around 2022, but it is offline again; the archived forum and older wiki are still useful for tutorials and background[^wayback_ipodhaven_ipodwizard][^wayback_ipodwizard_wiki_main].
-
-There is not much current discussion or maintained documentation for iPodWizard, so I would treat it as an experimentation topic rather than a recommended mod. If you do explore it, make sure your firmware matches your exact iPod model and keep a recovery path handy.
-
-<Alert type="info">
-  The Internet Archive hosts an iPod Firmware Archive that may be useful for research and recovery
-  context[^archive_ipod_firmware_archive], but you should not flash random firmware files unless you
-  understand exactly what they are for and how to recover your device.
-</Alert>
+The archived forum and wiki have older tutorials. The iPod Firmware Archive has copies of original firmware.[^wayback_ipodhaven_ipodwizard][^wayback_ipodwizard_wiki_main][^archive_ipod_firmware_archive]
 
 ---
 
@@ -1236,6 +1253,10 @@ This guide is a community effort. It is compiled from a markdown document on [Gi
 
 [^github_crozone_ipodloader2]: [GitHub - crozone/ipodloader2](https://github.com/crozone/ipodloader2)
 
+[^github_ipodwizard_pause]: [GitHub - iPodWizard project status](https://github.com/TheMetalWizard/iPodWizard#paused-1st-dec-2026)
+
+[^github_ipodwizard_v135]: [GitHub - iPodWizard v1.3.5 release notes](https://github.com/TheMetalWizard/iPodWizard/releases/tag/v1.3.5)
+
 [^github_loafbrad_ipod_bluetooth_arduino]: [GitHub - loafbrad/ipod_bluetooth_arduino](https://github.com/loafbrad/ipod_bluetooth_arduino)
 
 [^github_loafbrad_rockbox_bluetooth_release]: [GitHub - loafbrad Rockbox Bluetooth release](https://github.com/loafbrad/rockbox/releases/tag/Release)
@@ -1296,6 +1317,8 @@ This guide is a community effort. It is compiled from a markdown document on [Gi
 
 [^reddit_headphone_jack_connector_part_number]: [Reddit - Headphone jack connector part number comment](https://www.reddit.com/r/IpodClassic/comments/1pt95sy/comment/nvhyou1/)
 
+[^reddit_ipodwizard_v136]: [Reddit - iPodWizard v1.3.6 announcement](https://www.reddit.com/r/ipod/comments/1ya5n66/ipodwizard_v136_more/)
+
 [^reddit_oxyll_bt_mod_kcx_active_low]: [Reddit - Oxyll BT mod with KCX_BT_EMITTER](https://www.reddit.com/r/IpodClassic/comments/1dxbom8/comment/lc0qoe0/)
 
 [^reddit_rockbox_storage_limit]: [Reddit - Rockbox storage limit](https://www.reddit.com/r/ipod/comments/15y29wm/comment/jxawsp1/)
@@ -1307,6 +1330,10 @@ This guide is a community effort. It is compiled from a markdown document on [Gi
 [^reddit_sandisk_card_issue_3]: [Reddit - Sandisk card issue (3)](https://www.reddit.com/r/ipod/comments/pmbdtv/comment/hchdk91/)
 
 [^reddit_user_olsro_donate]: Like Olsro's work? Consider donating to their [Patreon](https://www.patreon.com/Olsro)
+
+[^repriseos]: [RepriseOS - Features and downloads](https://repriseos.com/)
+
+[^repriseos_faq]: [RepriseOS - Compatibility, installation and troubleshooting](https://repriseos.com/faq/)
 
 [^reputation_eoe_negative_1]: [Reddit - Negative EOE comment (1)](https://www.reddit.com/r/IpodClassic/comments/1j5184j/elite_obsolete_experience/)
 
