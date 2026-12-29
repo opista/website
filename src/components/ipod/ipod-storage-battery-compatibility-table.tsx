@@ -194,7 +194,7 @@ const batteryMap: CompatibilityRow[] = [
       {
         link: "https://s.click.aliexpress.com/e/_oCNvre3",
         measurements: [82, 50.3, 3.9],
-        note: "Be careful when selecting your battery, there are multiple options. You want a depth AT OR BELOW 4mm",
+        note: "Choose the thin back option. Check the height and width as well as the 4mm depth limit.",
       },
       {
         link: "https://s.click.aliexpress.com/e/_oB8NWCP",
