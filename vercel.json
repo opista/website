@@ -1,9 +1,0 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": {
-    "deploymentEnabled": {
-      "review/ipod-fit-20261229": false,
-      "review/ipod-search-20261229": false
-    }
-  }
-}
