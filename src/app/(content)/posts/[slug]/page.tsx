@@ -31,26 +31,28 @@ export async function generateMetadata({
     return {};
   }
 
+  const title = page.metaTitle ?? page.title;
+  const description = page.metaDescription ?? page.description;
   const url = `${BASE_SITE_URL}/posts/${page.slug}`;
 
   return {
     alternates: {
       canonical: url,
     },
-    description: page.description,
+    description,
     openGraph: {
-      description: page.description,
+      description,
       modifiedTime: page.modifiedAt.toISOString(),
       publishedTime: page.createdAt.toISOString(),
-      title: page.title,
+      title,
       type: "article",
       url,
     },
-    title: `${page.title} - OPISTA`,
+    title: page.metaTitle ?? `${page.title} - OPISTA`,
     twitter: {
       card: "summary_large_image",
-      description: page.description,
-      title: page.title,
+      description,
+      title,
     },
   };
 }

@@ -16,6 +16,8 @@ export type PageContent = {
   createdAt: Date;
   description: string;
   link?: string;
+  metaDescription?: string;
+  metaTitle?: string;
   modifiedAt: Date;
   popular?: boolean;
   price?: string;
