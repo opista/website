@@ -14,7 +14,7 @@
     "@next/bundle-analyzer": "16.4.3",
     "@next/eslint-plugin-next": "^16.3.6",
     "@next/third-parties": "16.4.3",
-    "@tabler/icons-react": "^3.48.0",
+    "@tabler/icons-react": "^3.64.0",
     "@tailwindcss/postcss": "^4.2.1",
     "clsx": "^2.1.1",
     "eslint-plugin-perfectionist": "^5.14.0",
